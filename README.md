@@ -2,15 +2,13 @@
 **Baselines y Cumplimiento como Código**
 
 * **Asignatura:** Seguridad en Sistemas Operativos (Técnico Superior en Ciberseguridad)
-* **Grupo:** 32
+* **Grupo:** CS-3-2
 * **Caso de Estudio:** Farmacias del Istmo (35 Sucursales - Cumplimiento PCI DSS)
-* **Fecha de preparación:** 8 de diciembre de 2026 | Panamá
-* **Docente / CIO del caso:** Mgtr. Rodrigo Him
+* **Docente: Juan Pablo Zelayandia
 
 ### Estudiantes Integrantes (Por Completar)
-1. Nombre del estudiante 1:
-2. Nombre del estudiante 2:
-3. Nombre del estudiante 3:
+1. Nombre del estudiante 1: Heidy Nicole Cruz Sánchez
+2. Nombre del estudiante 2: Santiago Emanuel Valdes
 
 ---
 
